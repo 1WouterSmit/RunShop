@@ -1,0 +1,6 @@
+@RunShopBackend_HostAddress = http://localhost:5022
+
+GET {{RunShopBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
